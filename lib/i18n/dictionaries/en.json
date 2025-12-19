@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Home",
+    "bridal": "Bridal",
+    "services": "Services",
+    "lessons": "Makeup Lessons",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "bookNow": "Book Now",
+    "viewServices": "View Services",
+    "getInTouch": "Get in Touch",
+    "readMore": "Read More",
+    "exploreServices": "Explore Services"
+  },
+  "contact": {
+    "hero": {
+      "subtitle": "GET IN TOUCH",
+      "title": "Let's Create Something",
+      "titleEmphasis": "Beautiful",
+      "description": "I would love to hear from you. Whether you're planning your wedding day, looking for makeup lessons, or have questions about my services, I'm here to help bring your vision to life."
+    },
+    "form": {
+      "title": "Book Your",
+      "titleEmphasis": "Discovery Call",
+      "subtitle": "Fill out the form below and I'll get back to you within 24-48 hours",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Your name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+353 ...",
+      "service": "Service of Interest",
+      "servicePlaceholder": "Select a service",
+      "serviceOptions": {
+        "bridal": "Bridal Makeup",
+        "trial": "Bridal Trial",
+        "occasion": "Special Occasion",
+        "lessons": "Makeup Lessons",
+        "other": "Other"
+      },
+      "date": "Preferred Date (if applicable)",
+      "dateFlexible": "I don't have a specific date / Flexible date",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your event, vision, and any questions you have...",
+      "submit": "SEND VIA WHATSAPP",
+      "required": " *"
+    },
+    "info": {
+      "title": "Other Ways to",
+      "titleEmphasis": "Connect",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "locationValue": "Dublin, Ireland",
+      "instagram": "Instagram",
+      "quickMessage": {
+        "title": "Prefer a Quick Message?",
+        "description": "Send me a DM on Instagram for the fastest response! I'm most active there and love connecting with brides-to-be.",
+        "action": "Send a DM"
+      }
+    },
+    "cta": {
+      "subtitle": "NEXT STEPS",
+      "title": "Ready to Begin Your",
+      "titleEmphasis": "Beauty Journey?",
+      "description": "After you reach out, we'll schedule a discovery call to discuss your vision, answer any questions, and ensure we're the perfect match for your special day.",
+      "viewServices": "VIEW SERVICES",
+      "bridalPackages": "BRIDAL PACKAGES",
+      "nextSteps": {
+        "title": "What Happens Next?",
+        "step1": {
+          "title": "Discovery Call",
+          "description": "We'll discuss your vision, wedding details, and makeup preferences"
+        },
+        "step2": {
+          "title": "Trial Session",
+          "description": "Book a bridal trial to perfect your look and ensure you love it"
+        },
+        "step3": {
+          "title": "Your Special Day",
+          "description": "Relax and enjoy while I create your perfect bridal look"
+        }
+      }
+    }
+  }
+}

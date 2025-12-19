@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "bridal": "Novia",
+    "services": "Servicios",
+    "lessons": "Clases de Maquillaje",
+    "about": "Sobre Mí",
+    "contact": "Contacto",
+    "blog": "Blog"
+  },
+  "common": {
+    "learnMore": "Saber Más",
+    "bookNow": "Reservar Ahora",
+    "viewServices": "Ver Servicios",
+    "getInTouch": "Contáctame",
+    "readMore": "Leer Más",
+    "exploreServices": "Explorar Servicios"
+  },
+  "contact": {
+    "hero": {
+      "subtitle": "PONTE EN CONTACTO",
+      "title": "Creemos Algo",
+      "titleEmphasis": "Hermoso",
+      "description": "Me encantaría saber de ti. Ya sea que estés planeando tu día de boda, buscando clases de maquillaje o tengas preguntas sobre mis servicios, estoy aquí para ayudarte a hacer realidad tu visión."
+    },
+    "form": {
+      "title": "Reserva tu",
+      "titleEmphasis": "Llamada de Descubrimiento",
+      "subtitle": "Completa el formulario y te responderé en 24-48 horas",
+      "fullName": "Nombre Completo",
+      "fullNamePlaceholder": "Tu nombre",
+      "email": "Correo Electrónico",
+      "emailPlaceholder": "tu@email.com",
+      "phone": "Número de Teléfono",
+      "phonePlaceholder": "+34 ...",
+      "service": "Servicio de Interés",
+      "servicePlaceholder": "Selecciona un servicio",
+      "serviceOptions": {
+        "bridal": "Maquillaje de Novia",
+        "trial": "Prueba de Novia",
+        "occasion": "Ocasión Especial",
+        "lessons": "Clases de Maquillaje",
+        "other": "Otro"
+      },
+      "date": "Fecha Preferida (si aplica)",
+      "dateFlexible": "No tengo fecha específica / Fecha flexible",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntame sobre tu evento, visión y cualquier pregunta que tengas...",
+      "submit": "ENVIAR POR WHATSAPP",
+      "required": " *"
+    },
+    "info": {
+      "title": "Otras Formas de",
+      "titleEmphasis": "Conectar",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "location": "Ubicación",
+      "locationValue": "Dublín, Irlanda",
+      "instagram": "Instagram",
+      "quickMessage": {
+        "title": "¿Prefieres un Mensaje Rápido?",
+        "description": "¡Envíame un DM en Instagram para la respuesta más rápida! Soy más activa allí y me encanta conectar con futuras novias.",
+        "action": "Enviar un DM"
+      }
+    },
+    "cta": {
+      "subtitle": "PRÓXIMOS PASOS",
+      "title": "¿Lista para Comenzar tu",
+      "titleEmphasis": "Viaje de Belleza?",
+      "description": "Después de que te pongas en contacto, programaremos una llamada de descubrimiento para discutir tu visión, responder cualquier pregunta y asegurarnos de que somos la pareja perfecta para tu día especial.",
+      "viewServices": "VER SERVICIOS",
+      "bridalPackages": "PAQUETES DE NOVIA",
+      "nextSteps": {
+        "title": "¿Qué Sigue?",
+        "step1": {
+          "title": "Llamada de Descubrimiento",
+          "description": "Hablaremos sobre tu visión, detalles de la boda y preferencias de maquillaje"
+        },
+        "step2": {
+          "title": "Sesión de Prueba",
+          "description": "Reserva una prueba de novia para perfeccionar tu look y asegurarte de que te encante"
+        },
+        "step3": {
+          "title": "Tu Día Especial",
+          "description": "Relájate y disfruta mientras creo tu look nupcial perfecto"
+        }
+      }
+    }
+  }
+}
