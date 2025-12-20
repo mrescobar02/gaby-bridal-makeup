@@ -10,18 +10,19 @@ import ContactCTA from '@/components/contact/contact-cta'
 export default async function ContactPage({
   params,
 }: {
-  params: { lang: Locale }
+  params: Promise<{ lang: Locale }>
 }) {
-  const dict = await getDictionary(params.lang)
+  const { lang } = await params
+  const dict = await getDictionary(lang)
 
   return (
     <>
       <Header />
       <main>
         <ContactHero dict={dict.contact.hero} />
-        <ContactForm dict={dict.contact.form} lang={params.lang} />
+        <ContactForm dict={dict.contact.form} lang={lang} />
         <ContactInfo dict={dict.contact.info} />
-        <ContactCTA dict={dict.contact.cta} lang={params.lang} />
+        <ContactCTA dict={dict.contact.cta} lang={lang} />
       </main>
       <Footer />
     </>
