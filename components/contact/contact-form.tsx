@@ -1,14 +1,15 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Label } from '@/components/ui/label'
 import { Locale } from '@/lib/i18n/config'
-import { Send } from 'lucide-react'
+import { Send, ChevronDown } from 'lucide-react'
 import { usePathname } from 'next/navigation'
+import { countryCodes, countryCodeToDialCode } from '@/lib/country-codes'
 
 interface ContactFormProps {
   dict: {
@@ -21,8 +22,8 @@ interface ContactFormProps {
     emailPlaceholder: string
     phone: string
     phonePlaceholder: string
-    service: string
-    servicePlaceholder: string
+    services: string
+    servicesPlaceholder: string
     serviceOptions: {
       bridal: string
       trial: string
@@ -32,6 +33,9 @@ interface ContactFormProps {
     }
     date: string
     dateFlexible: string
+    location: string
+    locationPlaceholder: string
+    locationUndefined: string
     message: string
     messagePlaceholder: string
     submit: string
@@ -46,11 +50,44 @@ export default function ContactForm({ dict, lang }: ContactFormProps) {
     name: '',
     email: '',
     phone: '',
-    service: '',
+    services: [] as string[],
     date: '',
+    location: '',
     message: '',
   })
   const [isDateFlexible, setIsDateFlexible] = useState(false)
+  const [isLocationUndefined, setIsLocationUndefined] = useState(false)
+  const [countryCode, setCountryCode] = useState('+353')
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false)
+  const [searchQuery, setSearchQuery] = useState('')
+  const dropdownRef = useRef<HTMLDivElement>(null)
+
+  // Detectar país del usuario y establecer código de país
+  useEffect(() => {
+    fetch('https://ipapi.co/json/')
+      .then(res => res.json())
+      .then(data => {
+        if (data.country_code && countryCodeToDialCode[data.country_code]) {
+          setCountryCode(countryCodeToDialCode[data.country_code])
+        }
+      })
+      .catch(() => {
+        // En caso de error, mantener valor por defecto +353
+        console.log('Could not detect country, using default +353')
+      })
+  }, [])
+
+  // Cerrar dropdown al hacer clic fuera
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setIsDropdownOpen(false)
+        setSearchQuery('')
+      }
+    }
+    document.addEventListener('mousedown', handleClickOutside)
+    return () => document.removeEventListener('mousedown', handleClickOutside)
+  }, [])
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
@@ -59,8 +96,8 @@ export default function ContactForm({ dict, lang }: ContactFormProps) {
     const currentLang = pathname.startsWith('/es') ? 'es' : 'en'
     
     // Construir el mensaje de WhatsApp
-    const serviceText = formData.service 
-      ? dict.serviceOptions[formData.service as keyof typeof dict.serviceOptions] 
+    const servicesText = formData.services.length > 0
+      ? formData.services.map(s => dict.serviceOptions[s as keyof typeof dict.serviceOptions]).join(', ')
       : ''
     
     const greeting = currentLang === 'es' 
@@ -69,12 +106,16 @@ export default function ContactForm({ dict, lang }: ContactFormProps) {
     
     const emailText = currentLang === 'es' ? 'mi correo es' : 'my email is'
     const interestText = currentLang === 'es' 
-      ? 'me interesa solicitar un servicio de' 
-      : "I'm interested in a service of"
+      ? 'Me interesan los siguientes servicios' 
+      : "I'm interested in the following services"
     
     const eventText = currentLang === 'es'
       ? 'El evento se realizaría para'
       : 'The event would be on'
+    
+    const locationText = currentLang === 'es'
+      ? 'Ubicación del evento'
+      : 'Event location'
     
     const descriptionText = currentLang === 'es' ? 'Descripción' : 'Description'
     
@@ -82,16 +123,21 @@ export default function ContactForm({ dict, lang }: ContactFormProps) {
     
     if (formData.phone) {
       const phoneText = currentLang === 'es' ? 'mi teléfono es' : 'my phone is'
-      message += `, ${phoneText} ${formData.phone}`
+      message += `, ${phoneText} ${countryCode} ${formData.phone}`
     }
     
-    if (serviceText) {
-      message += `, ${interestText} ${serviceText}`
+    if (servicesText) {
+      message += `\n\n${interestText}: ${servicesText}`
     }
     
     // Solo incluir fecha si no es flexible y hay una fecha seleccionada
     if (!isDateFlexible && formData.date) {
       message += `\n\n${eventText} ${formData.date}`
+    }
+    
+    // Incluir ubicación si no es indefinida y hay una ubicación
+    if (!isLocationUndefined && formData.location) {
+      message += `\n${locationText}: ${formData.location}`
     }
     
     if (formData.message) {
@@ -125,27 +171,50 @@ export default function ContactForm({ dict, lang }: ContactFormProps) {
     })
   }
 
-  // Calcular fecha mínima según el servicio
+  const handleServiceChange = (service: string) => {
+    setFormData(prev => ({
+      ...prev,
+      services: prev.services.includes(service)
+        ? prev.services.filter(s => s !== service)
+        : [...prev.services, service]
+    }))
+  }
+
+  // Calcular fecha mínima según los servicios seleccionados
   const getMinDate = () => {
     const today = new Date()
     let minDate = new Date(today)
     
-    switch (formData.service) {
-      case 'bridal': // Maquillaje de novia - mínimo 1 mes
-        minDate.setMonth(minDate.getMonth() + 1)
-        break
-      case 'trial': // Prueba de novia - mínimo 1 semana
-        minDate.setDate(minDate.getDate() + 7)
-        break
-      case 'occasion': // Ocasión especial - sin restricción
-      case 'lessons': // Clases - sin restricción
-      case 'other': // Otro - sin restricción
-      default:
-        minDate = today
-        break
+    // Si incluye bridal, mínimo 1 mes
+    if (formData.services.includes('bridal')) {
+      minDate.setMonth(minDate.getMonth() + 1)
+    }
+    // Si incluye trial (y no bridal), mínimo 1 semana
+    else if (formData.services.includes('trial')) {
+      minDate.setDate(minDate.getDate() + 7)
+    }
+    // Otros servicios sin restricción
+    else {
+      minDate = today
     }
     
     return minDate.toISOString().split('T')[0]
+  }
+
+  // Filtrar países según búsqueda
+  const filteredCountries = countryCodes.filter(country => {
+    const query = searchQuery.toLowerCase()
+    return (
+      country.name.toLowerCase().includes(query) ||
+      country.dialCode.includes(query) ||
+      country.code.toLowerCase().includes(query)
+    )
+  })
+
+  const handleCountrySelect = (dialCode: string) => {
+    setCountryCode(dialCode)
+    setIsDropdownOpen(false)
+    setSearchQuery('')
   }
 
   return (
@@ -207,68 +276,160 @@ export default function ContactForm({ dict, lang }: ContactFormProps) {
             <div className="grid md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <Label htmlFor="phone">{dict.phone}</Label>
-                <Input
-                  id="phone"
-                  name="phone"
-                  type="tel"
-                  value={formData.phone}
-                  onChange={handleChange}
-                  placeholder={dict.phonePlaceholder}
-                  className="bg-cream-50/30"
-                />
+                <div className="flex gap-2">
+                  {/* Custom searchable country code selector */}
+                  <div className="relative" ref={dropdownRef}>
+                    <button
+                      type="button"
+                      onClick={() => setIsDropdownOpen(!isDropdownOpen)}
+                      className="w-32 h-10 flex items-center justify-between gap-2 rounded-md border border-input bg-cream-50/30 px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      <span className="truncate">
+                        {countryCodes.find(c => c.dialCode === countryCode)?.flag} {countryCode}
+                      </span>
+                      <ChevronDown className="w-4 h-4 opacity-50" />
+                    </button>
+                    
+                    {isDropdownOpen && (
+                      <div className="absolute z-50 top-full mt-1 w-80 max-h-80 overflow-hidden rounded-md border border-input bg-white shadow-lg">
+                        {/* Search input */}
+                        <div className="p-2 border-b">
+                          <Input
+                            type="text"
+                            placeholder="Search country..."
+                            value={searchQuery}
+                            onChange={(e) => setSearchQuery(e.target.value)}
+                            className="h-8 text-sm"
+                            autoFocus
+                          />
+                        </div>
+                        {/* Country list */}
+                        <div className="overflow-y-auto max-h-64">
+                          {filteredCountries.length > 0 ? (
+                            filteredCountries.map((country) => (
+                              <button
+                                key={country.code}
+                                type="button"
+                                onClick={() => handleCountrySelect(country.dialCode)}
+                                className="w-full flex items-center gap-2 px-3 py-2 text-sm hover:bg-accent text-left"
+                              >
+                                <span className="text-lg">{country.flag}</span>
+                                <span className="flex-1 truncate">{country.name}</span>
+                                <span className="text-muted-foreground">{country.dialCode}</span>
+                              </button>
+                            ))
+                          ) : (
+                            <div className="px-3 py-8 text-center text-sm text-muted-foreground">
+                              No countries found
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                  <Input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    value={formData.phone}
+                    onChange={handleChange}
+                    placeholder={dict.phonePlaceholder}
+                    className="bg-cream-50/30 flex-1"
+                  />
+                </div>
               </div>
 
-              <div className="space-y-2">
-                <Label htmlFor="service">{dict.service}{dict.required}</Label>
-                <select
-                  id="service"
-                  name="service"
-                  value={formData.service}
-                  onChange={handleChange}
-                  required
-                  className="w-full rounded-md border border-input bg-cream-50/30 px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                >
-                  <option value="">{dict.servicePlaceholder}</option>
-                  <option value="bridal">{dict.serviceOptions.bridal}</option>
-                  <option value="trial">{dict.serviceOptions.trial}</option>
-                  <option value="occasion">{dict.serviceOptions.occasion}</option>
-                  <option value="lessons">{dict.serviceOptions.lessons}</option>
-                  <option value="other">{dict.serviceOptions.other}</option>
-                </select>
+              <div className="space-y-3">
+                <Label>{dict.services}{dict.required}</Label>
+                <div className="space-y-2 p-4 border border-input rounded-md bg-cream-50/30">
+                  {Object.entries(dict.serviceOptions).map(([key, label]) => (
+                    <div key={key} className="flex items-center gap-2">
+                      <input
+                        type="checkbox"
+                        id={`service-${key}`}
+                        checked={formData.services.includes(key)}
+                        onChange={() => handleServiceChange(key)}
+                        className="w-4 h-4 text-brown-600 border-gray-300 rounded focus:ring-brown-500"
+                      />
+                      <Label 
+                        htmlFor={`service-${key}`}
+                        className="font-normal text-sm cursor-pointer"
+                      >
+                        {label}
+                      </Label>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
 
-            <div className="space-y-3">
-              <Label htmlFor="date">{dict.date}</Label>
-              <Input
-                id="date"
-                name="date"
-                type="date"
-                value={formData.date}
-                onChange={handleChange}
-                min={getMinDate()}
-                disabled={isDateFlexible}
-                className="bg-cream-50/30"
-              />
-              <div className="flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  id="dateFlexible"
-                  checked={isDateFlexible}
-                  onChange={(e) => {
-                    setIsDateFlexible(e.target.checked)
-                    if (e.target.checked) {
-                      setFormData({ ...formData, date: '' })
-                    }
-                  }}
-                  className="w-4 h-4 text-brown-600 border-gray-300 rounded focus:ring-brown-500"
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="space-y-3">
+                <Label htmlFor="date">{dict.date}</Label>
+                <Input
+                  id="date"
+                  name="date"
+                  type="date"
+                  value={formData.date}
+                  onChange={handleChange}
+                  min={getMinDate()}
+                  disabled={isDateFlexible}
+                  className="bg-cream-50/30"
                 />
-                <Label 
-                  htmlFor="dateFlexible" 
-                  className="font-normal text-sm text-gray-600 cursor-pointer"
-                >
-                  {dict.dateFlexible}
-                </Label>
+                <div className="flex items-center gap-2">
+                  <input
+                    type="checkbox"
+                    id="dateFlexible"
+                    checked={isDateFlexible}
+                    onChange={(e) => {
+                      setIsDateFlexible(e.target.checked)
+                      if (e.target.checked) {
+                        setFormData({ ...formData, date: '' })
+                      }
+                    }}
+                    className="w-4 h-4 text-brown-600 border-gray-300 rounded focus:ring-brown-500"
+                  />
+                  <Label 
+                    htmlFor="dateFlexible" 
+                    className="font-normal text-sm text-gray-600 cursor-pointer"
+                  >
+                    {dict.dateFlexible}
+                  </Label>
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                <Label htmlFor="location">{dict.location}</Label>
+                <Input
+                  id="location"
+                  name="location"
+                  type="text"
+                  value={formData.location}
+                  onChange={handleChange}
+                  disabled={isLocationUndefined}
+                  placeholder={dict.locationPlaceholder}
+                  className="bg-cream-50/30"
+                />
+                <div className="flex items-center gap-2">
+                  <input
+                    type="checkbox"
+                    id="locationUndefined"
+                    checked={isLocationUndefined}
+                    onChange={(e) => {
+                      setIsLocationUndefined(e.target.checked)
+                      if (e.target.checked) {
+                        setFormData({ ...formData, location: '' })
+                      }
+                    }}
+                    className="w-4 h-4 text-brown-600 border-gray-300 rounded focus:ring-brown-500"
+                  />
+                  <Label 
+                    htmlFor="locationUndefined" 
+                    className="font-normal text-sm text-gray-600 cursor-pointer"
+                  >
+                    {dict.locationUndefined}
+                  </Label>
+                </div>
               </div>
             </div>
 

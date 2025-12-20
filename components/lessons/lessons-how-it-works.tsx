@@ -29,16 +29,17 @@ export function LessonsHowItWorks() {
 
         <div className="relative">
           {/* Vertical line */}
-          <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border -translate-x-1/2 hidden md:block" />
+          <div className="absolute left-1/2 top-5 bottom-0 w-px bg-border -translate-x-1/2 hidden md:block" />
 
           <div className="space-y-12">
             {steps.map((step, index) => (
               <div key={index} className="text-center relative">
-                {/* Circle marker */}
-                <div className="hidden md:block absolute left-1/2 top-0 w-3 h-3 rounded-full bg-accent -translate-x-1/2 -translate-y-1/2" />
-
-                <h3 className="text-sm tracking-[0.15em] text-foreground mb-4">{t(step.titleKey)}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed max-w-xl mx-auto">
+                <h3 className="text-sm tracking-[0.15em] text-foreground mb-4 bg-background">
+                  {t(step.titleKey)}
+                </h3>
+                {/* Circle marker below title with background */}
+                <div className="hidden md:block absolute left-1/2 top-5 w-3 h-3 rounded-full bg-accent -translate-x-1/2 ring-4 ring-background" />
+                <p className="text-sm text-muted-foreground leading-relaxed max-w-xl mx-auto bg-background relative z-10">
                   {t(step.descriptionKey)}
                 </p>
               </div>
