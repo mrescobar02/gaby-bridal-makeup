@@ -4,7 +4,7 @@ import type { NextRequest } from 'next/server'
 const locales = ['en', 'es']
 const defaultLocale = 'es'
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname
 
   // Skip if it's a static file

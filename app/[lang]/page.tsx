@@ -12,9 +12,10 @@ import { PortfolioGallery } from '@/components/portfolio-gallery'
 export default async function HomePage({
   params,
 }: {
-  params: { lang: Locale }
+  params: Promise<{ lang: Locale }>
 }) {
-  const dict = await getDictionary(params.lang)
+  const { lang } = await params
+  const dict = await getDictionary(lang)
 
   return (
     <>
