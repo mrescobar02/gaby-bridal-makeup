@@ -407,7 +407,7 @@ const translations: Record<Language, Record<string, string>> = {
     "footer.copyright": "© Gabriela Alvarez 2024 | Todos los Derechos Reservados",
 
     // Bridal Page
-    "bridal.hero.subtitle": "Una Experiencia Que Siempre Recordarás",
+    "bridal.hero.subtitle": "Una Experiencia Que Vas a Sentir en el Corazón",
     "bridal.hero.title1": "Luce Lo Mejor en",
     "bridal.hero.title2": "Tu Día Especial",
     "bridal.hero.description":
