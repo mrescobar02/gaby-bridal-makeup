@@ -151,30 +151,40 @@ const translations: Record<Language, Record<string, string>> = {
 
     "bridal.trial.subtitle": "Your",
     "bridal.trial.title": "Bridal Trial",
-    "bridal.trial.p1": "Trials are such an exciting and fun part of your wedding process.",
+    "bridal.trial.p1": "Remember that magical moment when you said \"yes\" to your dress? ✨",
     "bridal.trial.p2":
-      'It is a time for us to create the look you want for your wedding day. No bride is the same so it\'s important to me that we take our time to understand the look you want and make sure you feel like "YOU" on your wedding day.',
+      "The bridal trial is that same moment, but with your makeup: the \"Say Yes to the Makeup\".",
     "bridal.trial.p3":
-      'Trials are held approximately 3 to 6 months prior to your wedding day. I will send you a quick questionnaire beforehand that will help me understand your everyday makeup habits and preferences. We will go through your inspiration pictures/mood board and create a bespoke look that feels true to "YOU". Alternatively, you may not have any idea, don\'t worry we can discuss options at your trial.',
+      "Many brides believe that the trial is only for the makeup artist's benefit, but the reality is that it's designed especially for you. This space is your opportunity to experiment, adjust, and discover the look that reflects your essence. Here we define together the style, colors, and every detail, without the time pressure you'll have on your wedding day.",
     "bridal.trial.p4":
-      "I pride myself on listening to my brides' requirements. We will take time to discuss your wedding in detail, from your dress, colour scheme, flowers, wedding vibe and your personal makeup style. Trials are a longer appointment as we take our time to figure out your wedding look, we will experiment and try things until you feel confident in your makeup style.",
+      "It will be an encounter full of fun, laughter, and makeup, where you can see yourself, feel yourself, and recognize yourself in the image that reflects your essence. Additionally, the trial also allows us to rule out any possible allergy or reaction to the products, ensuring that everything is safe and perfect for you.",
     "bridal.trial.p5":
-      "I am also passionate about good skincare. I believe the key to flawless makeup starts with a good skincare routine. I can provide advice and tips on how to achieve the best skin for your wedding day.",
+      "The trial gives you peace of mind and security, because you'll know that on your big day everything will be perfectly taken care of.",
     "bridal.trial.p6":
-      "Before and After shots will be taken as well as a written record of what products we used. After the trial I will put together a personalized scheduled timetable for you.",
+      "Trials are held approximately 3 to 6 months prior to your wedding day. Investing in your bridal trial is giving yourself peace, confidence, and the certainty that your makeup will be as unforgettable as your dress.",
 
     "bridal.weddingDay.subtitle": "Your",
     "bridal.weddingDay.title": "Wedding Day",
     "bridal.weddingDay.p1":
-      "I understand that every bride wants their wedding day to be the most special and memorable day of their life. I am passionate about making sure my brides are relaxed, calm and happy on their wedding morning so they can begin their big day looking and feeling their absolute best. The feedback I get from my clients is that I am a calming presence on your wedding morning.",
+      "The big day has arrived, the one you dreamed of and waited for with so much excitement. My commitment is that you live each moment with calm and joy, knowing that your makeup is in expert and caring hands.",
     "bridal.weddingDay.p2":
-      "My signature bridal experience is luxurious, personal and perfect for the modern bride who wants to relax and enjoy their day. Planning is key to a successful wedding morning. I will arrive at the venue of your choice or home in plenty of time, equipped with a full kit and timetable, ready to create your perfect look.",
+      "At this stage there are no improvisations: everything we defined in your bridal trial comes to life. I will ensure that every detail is perfectly aligned with your essence, so that when you look in the mirror you see reflected the image that conveys your beauty and your story.",
     "bridal.weddingDay.p3":
-      "I love bringing an organised, positive and calming energy to your wedding morning. You will be able to sit back and relax on the day with the confidence that you are in my capable hands.",
+      "And if you didn't have your bridal trial, don't worry: your makeup will turn out equally amazing, because my experience and dedication are focused on bringing out the best in you and adapting to your needs in the moment.",
+    "bridal.weddingDay.p4":
+      "On this very special day I don't want to be \"just another vendor\". I want to be your companion, a friend who calms you, who is there for you and who accompanies you in every moment of your preparation.",
+    "bridal.weddingDay.p5":
+      "While you enjoy being surrounded by your loved ones, I will be there to ensure that your look stays impeccable, fresh and radiant throughout the entire day. This moment is not just makeup, it's a ritual of trust, tranquility and celebration.",
+    "bridal.weddingDay.p6":
+      "Your wedding day deserves to have everything live up to your dream… and my mission is for you to live it with the certainty that you shine with your own light. ✨",
     "bridal.weddingDay.priceLabel": "Prices start",
     "bridal.weddingDay.price": "FROM $250",
     "bridal.weddingDay.cta": "Get in touch to request a bespoke quote",
     "bridal.weddingDay.note": "For peak season, please be aware a minimum spend may apply.",
+
+    "bridal.cta.title": "Ready to Get Started?",
+    "bridal.cta.description": "Fill out the contact form and tell me about your special day. I'll respond within 24-48 hours to schedule your discovery call.",
+    "bridal.cta.button": "Go to Contact Form",
 
     // Services Page
     "services.hero.title": "Signature Services",
@@ -225,7 +235,7 @@ const translations: Record<Language, Record<string, string>> = {
     "lessons.hero.subtitle": "FEELING OVERWHELMED WITH MAKEUP?",
     "lessons.hero.title": "LET'S TEACH YOU\nALL THE SECRETS",
     "lessons.hero.location": "BESPOKE MAKEUP LESSONS",
-    "lessons.hero.city": "Miami, Florida",
+    "lessons.hero.city": ", Florida",
 
     "lessons.intro.subtitle": "INTRODUCING YOUR",
     "lessons.intro.title": "MAKEUP LESSON",
@@ -421,7 +431,7 @@ const translations: Record<Language, Record<string, string>> = {
       "Envíame un mensaje en mi formulario de contacto con toda la información posible sobre tu día especial. Luego te enviaré mi lista de precios y disponibilidad para una llamada de descubrimiento.",
     "bridal.process.step2.title": "Llamada de Descubrimiento",
     "bridal.process.step2.content":
-      "Se ofrece una llamada de descubrimiento a cada novia que busca reservar conmigo. Es la primera oportunidad para conocernos a un nivel más personal y hablar sobre tu boda. Responderé todas tus preguntas sobre cómo funciona mi servicio de maquillaje personalizado en tu día de boda.",
+      "Este espacio está diseñado para que te sientas escuchada y acompañada desde el primer momento. La llamada de descubrimiento no es una llamada de ventas, sino un encuentro cercano para conocernos, conversar sobre tus ideas y expectativas, y descubrir si juntas logramos esa conexión especial que hará de tu experiencia algo único.\n\nMi interés siempre será servirte, no venderte. Durante 20 a 30 minutos, de manera totalmente gratuita, podrás compartir tus sueños y necesidades, mientras yo te muestro cómo puedo acompañarte en tu gran día.\n\nLa llamada puede ser:\n\n• A solas contigo, para un espacio íntimo y personal.\n\n• Con tus damas, madre o suegra, si deseas que ellas también participen en la conversación.\n\n• Con tus wedding planners, en caso de que quieras integrar la planificación general de tu boda.\n\nSi deseas agendar tu llamada de descubrimiento, solo necesitas completar el formulario de contacto anterior.",
     "bridal.process.step3.title": "Tu Prueba Nupcial",
     "bridal.process.step3.content":
       'Las pruebas son una parte emocionante y divertida de tu proceso de boda. Es el momento para crear el look que deseas para tu día de boda. Ninguna novia es igual, así que es importante para mí que nos tomemos nuestro tiempo para entender el look que quieres y asegurarnos de que te sientas "TÚ MISMA" en tu día de boda.',
@@ -431,30 +441,40 @@ const translations: Record<Language, Record<string, string>> = {
 
     "bridal.trial.subtitle": "Tu",
     "bridal.trial.title": "Prueba Nupcial",
-    "bridal.trial.p1": "Las pruebas son una parte emocionante y divertida de tu proceso de boda.",
+    "bridal.trial.p1": "¿Recuerdas ese instante mágico en el que dijiste \"sí\" a tu vestido? ✨",
     "bridal.trial.p2":
-      'Es el momento para crear el look que deseas para tu día de boda. Ninguna novia es igual, así que es importante para mí que nos tomemos nuestro tiempo para entender el look que quieres y asegurarnos de que te sientas "TÚ MISMA" en tu día de boda.',
+      "La prueba nupcial es ese mismo momento, pero con tu maquillaje: el \"Say Yes to the Makeup\".",
     "bridal.trial.p3":
-      'Las pruebas se realizan aproximadamente de 3 a 6 meses antes de tu día de boda. Te enviaré un breve cuestionario de antemano que me ayudará a entender tus hábitos y preferencias de maquillaje diario. Revisaremos tus fotos de inspiración/moodboard y crearemos un look personalizado que se sienta fiel a "TI". Alternativamente, puede que no tengas ninguna idea, no te preocupes, podemos discutir opciones en tu prueba.',
+      "Muchas novias creen que la prueba es solo para beneficio de la maquillista, pero la realidad es que está pensada especialmente para ti. Este espacio es tu oportunidad de experimentar, ajustar y descubrir el look que refleje tu esencia. Aquí definimos juntas el estilo, los colores y cada detalle, sin la presión del tiempo que tendrás el día de tu boda.",
     "bridal.trial.p4":
-      "Me enorgullezco de escuchar los requisitos de mis novias. Nos tomaremos el tiempo para discutir tu boda en detalle, desde tu vestido, esquema de colores, flores, ambiente de la boda y tu estilo personal de maquillaje. Las pruebas son una cita más larga ya que nos tomamos nuestro tiempo para definir tu look de boda, experimentaremos y probaremos cosas hasta que te sientas segura con tu estilo de maquillaje.",
+      "Será un encuentro lleno de diversión, risas y maquillaje, donde podrás verte, sentirte y reconocerte en la imagen que refleja tu esencia. Además, la prueba también nos permite descartar cualquier posible alergia o reacción a los productos, asegurando que todo sea seguro y perfecto para ti.",
     "bridal.trial.p5":
-      "También me apasiona el buen cuidado de la piel. Creo que la clave para un maquillaje impecable comienza con una buena rutina de cuidado de la piel. Puedo proporcionar consejos y tips sobre cómo lograr la mejor piel para tu día de boda.",
+      "La prueba te regala tranquilidad y seguridad, porque sabrás que en tu gran día todo estará perfectamente cuidado.",
     "bridal.trial.p6":
-      "Se tomarán fotos del antes y después así como un registro escrito de los productos que usamos. Después de la prueba, prepararé un horario personalizado para ti.",
+      "Las pruebas se realizan aproximadamente de 3 a 6 meses antes de tu día de boda. Invertir en tu prueba nupcial es regalarte paz, confianza y la certeza de que tu maquillaje será tan inolvidable como tu vestido.",
 
     "bridal.weddingDay.subtitle": "Tu",
     "bridal.weddingDay.title": "Día de Boda",
     "bridal.weddingDay.p1":
-      "Entiendo que cada novia quiere que su día de boda sea el día más especial y memorable de su vida. Me apasiona asegurarme de que mis novias estén relajadas, tranquilas y felices en la mañana de su boda para que puedan comenzar su gran día viéndose y sintiéndose absolutamente lo mejor. Los comentarios que recibo de mis clientas es que soy una presencia tranquilizadora en la mañana de tu boda.",
+      "Llegó el gran día, ese que soñaste y esperaste con tanta ilusión. Mi compromiso es que vivas cada instante con calma y alegría, sabiendo que tu maquillaje está en manos expertas y cuidadosas.",
     "bridal.weddingDay.p2":
-      "Mi experiencia nupcial exclusiva es lujosa, personal y perfecta para la novia moderna que quiere relajarse y disfrutar de su día. La planificación es clave para una mañana de boda exitosa. Llegaré al lugar de tu elección o a tu casa con tiempo suficiente, equipada con un kit completo y horario, lista para crear tu look perfecto.",
+      "En esta etapa no hay improvisaciones: todo lo que definimos en tu prueba nupcial cobra vida. Yo me encargaré de que cada detalle esté perfectamente alineado con tu esencia, para que al mirarte en el espejo veas reflejada la imagen que transmite tu belleza y tu historia.",
     "bridal.weddingDay.p3":
-      "Me encanta llevar una energía organizada, positiva y tranquilizadora a la mañana de tu boda. Podrás sentarte y relajarte el día con la confianza de que estás en mis capaces manos.",
+      "Y si no tuviste tu prueba nupcial, no te preocupes: tu maquillaje saldrá igualmente genial, porque mi experiencia y dedicación están enfocadas en resaltar lo mejor de ti y en adaptarme a tus necesidades en el momento.",
+    "bridal.weddingDay.p4":
+      "En este día tan especial no quiero ser \"un proveedor más\". Quiero ser tu compañera, una amiga que te calma, que está para ti y que te acompaña en cada instante de tu preparación.",
+    "bridal.weddingDay.p5":
+      "Mientras disfrutas rodeada de tus seres queridos, yo estaré allí para asegurar que tu look se mantenga impecable, fresco y radiante durante toda la jornada. Este momento no es solo maquillaje, es un ritual de confianza, tranquilidad y celebración.",
+    "bridal.weddingDay.p6":
+      "Tu día de boda merece que todo esté a la altura de tu sueño… y mi misión es que lo vivas con la certeza de que brillas con luz propia. ✨",
     "bridal.weddingDay.priceLabel": "Precios desde",
     "bridal.weddingDay.price": "DESDE $250",
     "bridal.weddingDay.cta": "Contáctame para solicitar un presupuesto personalizado",
     "bridal.weddingDay.note": "Para temporada alta, ten en cuenta que puede aplicar un gasto mínimo.",
+
+    "bridal.cta.title": "¿Lista para Comenzar?",
+    "bridal.cta.description": "Completa el formulario de contacto y cuéntame sobre tu día especial. Responderé en 24-48 horas para programar tu llamada de descubrimiento.",
+    "bridal.cta.button": "Ir al Formulario de Contacto",
 
     // Services Page
     "services.hero.title": "Servicios Exclusivos",
@@ -505,7 +525,7 @@ const translations: Record<Language, Record<string, string>> = {
     "lessons.hero.subtitle": "¿TE SIENTES ABRUMADA CON EL MAQUILLAJE?",
     "lessons.hero.title": "DÉJAME ENSEÑARTE\nTODOS LOS SECRETOS",
     "lessons.hero.location": "CLASES DE MAQUILLAJE PERSONALIZADAS",
-    "lessons.hero.city": "Miami, Florida",
+    "lessons.hero.city": "Ciudad de Panamá",
 
     "lessons.intro.subtitle": "PRESENTANDO TU",
     "lessons.intro.title": "CLASE DE MAQUILLAJE",

@@ -24,6 +24,9 @@ export function BridalWeddingDay() {
               <p>{t("bridal.weddingDay.p1")}</p>
               <p>{t("bridal.weddingDay.p2")}</p>
               <p>{t("bridal.weddingDay.p3")}</p>
+              <p>{t("bridal.weddingDay.p4")}</p>
+              <p>{t("bridal.weddingDay.p5")}</p>
+              <p>{t("bridal.weddingDay.p6")}</p>
             </div>
 
             <div className="mb-8">
