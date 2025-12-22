@@ -60,7 +60,7 @@ export function BridalProcess() {
                   openIndex === index ? "max-h-96 opacity-100 mt-4" : "max-h-0 opacity-0"
                 }`}
               >
-                <p className="text-sm leading-relaxed text-foreground/70 font-sans">{t(step.contentKey)}</p>
+                <p className="text-sm leading-relaxed text-foreground/70 font-sans whitespace-pre-line">{t(step.contentKey)}</p>
               </div>
             </div>
           ))}

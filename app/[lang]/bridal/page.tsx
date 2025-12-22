@@ -4,6 +4,7 @@ import { BridalHero } from "@/components/bridal/bridal-hero"
 import { BridalProcess } from "@/components/bridal/bridal-process"
 import { BridalTrial } from "@/components/bridal/bridal-trial"
 import { BridalWeddingDay } from "@/components/bridal/bridal-wedding-day"
+import { BridalCTA } from "@/components/bridal/bridal-cta"
 
 export default function BridalPage() {
   return (
@@ -13,6 +14,7 @@ export default function BridalPage() {
       <BridalProcess />
       <BridalTrial />
       <BridalWeddingDay />
+      <BridalCTA />
       <Footer />
     </main>
   )
