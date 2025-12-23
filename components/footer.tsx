@@ -33,12 +33,6 @@ export function Footer() {
               >
                 {t("footer.lessons")}
               </Link>
-              <Link
-                href="/blog"
-                className="block text-sm text-[#472d1e]/70 hover:text-[#472d1e] transition-colors font-sans"
-              >
-                {t("footer.blog")}
-              </Link>
             </nav>
           </div>
 

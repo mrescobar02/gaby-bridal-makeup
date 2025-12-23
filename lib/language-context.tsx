@@ -20,7 +20,6 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.makeupLessons": "Makeup Lessons",
     "nav.about": "About",
     "nav.contact": "Contact",
-    "nav.blog": "Blog",
 
     // Hero Section
     "hero.subtitle": "Wedding Makeup Artist",
@@ -56,44 +55,60 @@ const translations: Record<Language, Record<string, string>> = {
     "about.hero.title1": "Behind the",
     "about.hero.title2": "Makeup Artist",
     "about.hero.intro":
-      "Hello, I'm Gabriela.\n\nI specialize in creating effortless, fresh and polished makeup for the modern bride. I am passionate about makeup, skincare and working in the world of weddings.\n\nI believe in creating fun, memorable makeup experiences that leave you feeling confident, happy and calm. I take pride in my makeup style and ensure that every bride feels radiant and confident on their special day. From the first consultation to the final touch up I am committed to making your wedding day truly memorable.",
+      "Hello, I'm Gabriela. Since I discovered makeup, I understood it's not just about techniques or products, but about people and unique moments. I'm passionate about accompanying brides on their special day, quinceañeras celebrating an unforgettable milestone, and every woman who wants to feel confident, radiant and happy.\n\nI love creating fresh, natural and polished looks that highlight the best in you without losing your essence. For me, doing makeup is listening, connecting and caring for every detail so you enjoy the experience as much as the result.\n\nI believe in beauty with purpose. In the power of good conversation while I apply foundation, in the silences that say 'I trust you', and in the details that make that day unforgettable.\n\nFrom the first conversation to the final touch-up, I'm with you. Because more than makeup, what I seek is to create an experience that embraces you, empowers you and makes you smile.",
+    "about.hero.signature.name": "Gabriela Álvarez",
+    "about.hero.signature.title": "Makeup Artist & Educator",
     "about.hero.cta": "BOOK A DISCOVERY CALL",
 
-    "about.journey.title1": "It all started out",
+    "about.journey.title1": "It all started",
     "about.journey.title2": "with my heart",
     "about.journey.title3": "telling me that I",
     "about.journey.title4": "wanted a change.",
     "about.journey.p1":
-      "My journey as a makeup artist began from my own experience. My mother was a beautician when I was growing up, she owned a salon for over 20 years and then went on to be a freelance makeup artist. She was always teaching me tricks and tips about skincare and makeup. Most teenage girls had posters of pop stars and boy bands when they are young, I was always drawn to the makeup in VOGUE, Glamour and Marie Claire magazines and I used to tear beauty campaigns from magazines and put them on my wall.",
+      "In 2016, when I was 15 years old, I created an online store to sell makeup brought from the United States, never imagining that decision would be the beginning of something much bigger. Surrounded by products, colors and techniques, I discovered a passion that transformed me. I started learning self-taught, practicing on my own face and on others, and later took courses to perfect my technique. My kit was basic, but my heart was full of desire to create art on every face.",
     "about.journey.p2":
-      "In 2015 my mother passed away from cancer, it was the hardest thing I have ever had to go through. It taught me life is short and you have to follow your dreams. So, I did just that.",
+      "Over time, I grew… and so did the doubts. Am I enough? Is this really worth it? The pandemic came and with it, a season of silence and abandonment. But in the midst of that darkness, I met Jesus. His love renewed my identity, my worth and my purpose. I understood that apart from Him I could do nothing… but near Him, everything was possible.",
     "about.journey.p3":
-      "I had spent years working in the corporate world, feeling unfulfilled and longing for something more meaningful. I decided to take a leap of faith and start out on my own. I trained at prestigious makeup academies under several top makeup artists and photographers while still working my day job. After I finished my qualification I started to do makeup jobs on the side building my business until one day I took the leap, quit my job and I have never looked back. Becoming a makeup artist was a dream of mine and I could not imagine doing anything else now. I wanted to do a job I was passionate about, that I could meet people and make them feel confident in their own skin.",
+      "That's how I started my journey on social media. By grace, it grew. Brands came, collaborations, and a new way to show the world what God had done with me. But what brought me back to makeup was something deeper: an elderly lady, in a consultation, allowed me to do her makeup completely. Her face changed, not because of the makeup, but because of what she felt. She felt loved. And I… remembered again why I started.",
+    "about.journey.p4":
+      "Today I do makeup for brides and quinceañeras, because I understand what it means to be in those stages. To you, quinceañera, I choose you because I know what it's like to be 15 and feel you must change something about yourself to be beautiful, when the reality is you're already beautiful. And to you, bride, I understand you because I also lived that day. I did my own makeup at my wedding, and I know that what's most needed isn't perfection… it's peace.",
+    "about.journey.p5":
+      "My longing is that, when I touch your face, you feel God embracing you. That my brushes are gentle caresses of the Holy Spirit. That my voice reminds you that you're already beautiful. I don't want to be just your makeup artist. I want to be your companion, your friend, your refuge in moments of transition.",
 
     "about.quote.text":
       "I am passionate about making sure my brides are relaxed, calm and happy on their wedding morning so they can begin their big day looking and feeling their absolute best.",
 
-    "about.expertise.title": "EXPERTISE",
-    "about.expertise.description":
-      "I believe that you can never know everything so I continue to train myself. Being a makeup artist for weddings is my passion but it isn't where it ends. I am constantly challenging myself by throwing myself into exciting photoshoots, attending masterclasses by the top makeup artists and brands such as NARS, Tom Ford, MAC, Armani, Bobbi Brown and Charlotte Tilbury to name a few and pushing boundaries by experimenting with new trends, styles and techniques that I learn.",
+    "about.expertise.title": "MY EXPERIENCE",
+    "about.expertise.p1":
+      "My journey in makeup has been deeply personal. Although much of my training has been self-taught, I can say with certainty that patience has been my best teacher. From a very young age I dedicated myself to studying, practicing and perfecting every technique, exploring colors, textures and styles with dedication and curiosity.",
+    "about.expertise.p2":
+      "Throughout the years, I have complemented my learning with professional training. In 2019 I obtained a certification with Only Masters, and that same year I had the privilege of participating in the only Danessa Myricks Masterclass held in Panama City—an experience that profoundly shaped my vision of makeup as art and as a tool for transformation.",
+    "about.expertise.p3":
+      "Today, every face I work on carries with it everything I've learned: technique, sensitivity and purpose.",
 
-    "about.bespoke.title": "BESPOKE",
-    "about.bespoke.description":
-      "I believe every bride is unique and deserves their own bespoke experience on their wedding day. I love creating natural and flawless looks that accentuates the natural beauty of my brides.",
+    "about.bespoke.title": "PURPOSE",
+    "about.bespoke.p1":
+      "My purpose goes beyond makeup. I pray that my hands be blessed, so you can see your face as the perfect canvas God created. That when my brushes pass over your skin you feel the gentle caresses of the Holy Spirit, and when I speak you hear God's peaceful voice.",
+    "about.bespoke.p2":
+      "I don't want to be just your makeup artist, I want to be your companion in moments of transition, that friend who makes you laugh, listens to you, calms you and defends you. I want to leave you beautiful, but beyond that I want to remind you that you already are.",
+    "about.bespoke.verse.title": "In Praise of the Virtuous Woman",
+    "about.bespoke.verse.reference": "Proverbs 31:10",
+    "about.bespoke.verse.text":
+      "Who can find a virtuous woman? For her worth is far above rubies.",
 
     "about.funFacts.subtitle": "BEHIND THE BRUSH",
     "about.funFacts.title": "FUN FACTS & FAVOURITES",
     "about.funFacts.intro":
-      "When I am not doing makeup I love to spend time with my family. Things I love and I will always make time for include: spending time with my loved ones, selfcare, being by the sea, luxurious shower gels/oils, a good skincare routine, perfume, new pyjamas, soft loungewear, a takeaway coffee from my favourite coffee shop, sea swimming, travelling and going out for dinner.",
+      "When I'm not doing makeup, I love enjoying the simple things: being at home with my husband and our dogs, sharing a good meal, going for walks without rushing. Family life is my refuge, and quiet moments are my favorite way to recharge.",
     "about.funFacts.fact1":
-      "I love living by the sea. It's calming and grounding and I feel extremely grateful to have the opportunity to live near the beach.",
+      "Lately I've discovered a passion for tourism. I love discovering new places, but above all, savoring them. Gastronomic tours are my preferred way to connect with the culture of each place—because I believe food tells stories, brings people together, and reveals much more than just flavors.",
     "about.funFacts.fact2":
-      "I am a big believer in selfcare. I love a luxurious shower gel/oil, it feels like a real luxury and I am all for something small that can bring you joy every day.",
+      "I also deeply enjoy fellowship with my church family. These are spaces that fill my soul, remind me of what matters, and connect me with the eternal.",
     "about.funFacts.fact3":
-      "My favourite perfume reminds me of special moments. Every day I wear it the scent brings back all the emotion.",
+      "Fun fact: I absolutely love massages—they're my form of therapy. If you spot me on the street with my hand outstretched while my husband massages it, just leave me be: that's exactly where I want to be.",
     "about.funFacts.fact4":
-      "I love buying myself fresh flowers and lighting a candle when I am working from home. I am a big believer a calm environment brings out my best work.",
-    "about.funFacts.fact5": "My favourite drink is a flat white on a weekday and a cocktail on a weekend.",
+      "I love creating calm environments at home. When I work, I like to light a candle and have fresh flowers nearby.",
+    "about.funFacts.fact5": "Simple, well-lived life is my greatest luxury.",
 
     // Bridal Experience
     "experience.subtitle": "Allow Me To Enhance Your Special Day",
@@ -117,7 +132,6 @@ const translations: Record<Language, Record<string, string>> = {
     "footer.bridal": "Bridal",
     "footer.specialEvents": "Special Events",
     "footer.lessons": "Makeup Lessons",
-    "footer.blog": "Read the Blog",
     "footer.info": "Info",
     "footer.contactMe": "Contact Me",
     "footer.policies": "Policies",
@@ -267,23 +281,123 @@ const translations: Record<Language, Record<string, string>> = {
 
     "lessons.pricing.title": "PRICING",
     "lessons.pricing.oneOnOne.title": "1:1 LESSONS",
-    "lessons.pricing.oneOnOne.price": "$150",
-    "lessons.pricing.oneOnOne.duration": "1.5 Hours",
-    "lessons.pricing.masterclass.title": "MASTERCLASS",
-    "lessons.pricing.masterclass.price": "$100 PP",
-    "lessons.pricing.masterclass.duration": "2 Hours",
+    "lessons.pricing.oneOnOne.price": "$200",
+    "lessons.pricing.oneOnOne.duration": "2:00h - 2:30h",
+    "lessons.pricing.masterclass.title": "GROUP LESSONS",
+    "lessons.pricing.masterclass.price": "$50 PP",
+    "lessons.pricing.masterclass.duration": "2:00h - 3:00h",
+    "lessons.pricing.masterclass.minParticipants": "Minimum 4 people, maximum 10",
     "lessons.pricing.startingFrom": "STARTING FROM",
-    "lessons.pricing.included": "WHAT'S INCLUDED",
     "lessons.pricing.cta": "ENQUIRE NOW",
 
-    "lessons.pricing.oneOnOne.item1": "Learning the importance of a skincare routine and how it affects your makeup.",
-    "lessons.pricing.oneOnOne.item2": "Foundations - formulas, application and getting your product to last",
-    "lessons.pricing.oneOnOne.item3": "Cream versus powder products - when to use them and how they work together",
-    "lessons.pricing.oneOnOne.item4":
-      "Color analysis - undertones, color correction, concealer versus corrector and what suits you.",
-    "lessons.pricing.oneOnOne.item5": "Face and eye shapes and how where we apply our makeup and the affects.",
-    "lessons.pricing.oneOnOne.item6": "Questions - open to answering any questions about your makeup concerns",
+    // 1:1 Lessons - Detailed sections
+    "lessons.pricing.oneOnOne.forWhom.title": "Who is this for",
+    "lessons.pricing.oneOnOne.forWhom.item1":
+      "For those who want to learn makeup in a personalized way, with step-by-step guidance without feeling overwhelmed.",
+    "lessons.pricing.oneOnOne.forWhom.item2":
+      "For those looking to stop imitating tutorials and start understanding what works for them in real life.",
+    "lessons.pricing.oneOnOne.forWhom.item3":
+      "For makeup lovers who want to build security and confidence in what they apply, with the guidance of a professional.",
 
+    "lessons.pricing.oneOnOne.includes.title": "What's included",
+    "lessons.pricing.oneOnOne.includes.item1":
+      "All materials needed to create a social makeup look during the class.",
+    "lessons.pricing.oneOnOne.includes.item2":
+      "Makeup products for you to practice and experiment without worrying about bringing anything.",
+    "lessons.pricing.oneOnOne.includes.item3": "Personalized guidance according to your skin type, style and needs.",
+    "lessons.pricing.oneOnOne.includes.item4": "Open space to resolve all your makeup questions.",
+
+    "lessons.pricing.oneOnOne.willLearn.title": "What you'll learn",
+    "lessons.pricing.oneOnOne.willLearn.item1": "Identify your skin type and how to prepare it correctly.",
+    "lessons.pricing.oneOnOne.willLearn.item2": "Recognize your undertone and learn the basic principles of color theory.",
+    "lessons.pricing.oneOnOne.willLearn.item3":
+      "Discover your personal style and how to apply it to makeup that truly represents you.",
+    "lessons.pricing.oneOnOne.willLearn.item4": "Foundation application and correction techniques adapted to your face.",
+    "lessons.pricing.oneOnOne.willLearn.item5":
+      "Visagism: understand your face shape and eyebrows to enhance your features.",
+    "lessons.pricing.oneOnOne.willLearn.item6":
+      "Differences between cream and powder products, and how to combine them correctly.",
+    "lessons.pricing.oneOnOne.willLearn.item7": "Precise shadow application according to your eye shape.",
+    "lessons.pricing.oneOnOne.willLearn.item8":
+      "We'll explore different product formulas to find what works best for you.",
+
+    "lessons.pricing.oneOnOne.duration.title": "Duration and format",
+    "lessons.pricing.oneOnOne.duration.time": "2:00h – 2:30h maximum",
+    "lessons.pricing.oneOnOne.duration.modality": "Individual format, with in-home class.",
+
+    // Group Lessons - Detailed sections
+    "lessons.pricing.masterclass.forWhom.title": "Who is this for",
+    "lessons.pricing.masterclass.forWhom.item1":
+      "For groups of friends who want to learn together in a fun and relaxed environment.",
+    "lessons.pricing.masterclass.forWhom.item2":
+      "For churches, youth groups or communities looking for an educational and entertaining activity.",
+    "lessons.pricing.masterclass.forWhom.item3":
+      "For those who prefer to learn in a group while maintaining personalized attention since it's not a very large group.",
+
+    "lessons.pricing.masterclass.includes.title": "What's included",
+    "lessons.pricing.masterclass.includes.item1":
+      "All materials needed for each participant to practice during the class.",
+    "lessons.pricing.masterclass.includes.item2":
+      "Personalized skin diagnosis for each participant.",
+    "lessons.pricing.masterclass.includes.item3":
+      "Live practice: we'll do our makeup during class to apply what we learn.",
+    "lessons.pricing.masterclass.includes.item4":
+      "Close attention focusing on important details for each participant.",
+
+    "lessons.pricing.masterclass.willLearn.title": "What you'll learn",
+    "lessons.pricing.masterclass.willLearn.item1":
+      "Daily makeup techniques that are quick and simple to apply.",
+    "lessons.pricing.masterclass.willLearn.item2":
+      "How to identify your skin type and basic preparation before makeup.",
+    "lessons.pricing.masterclass.willLearn.item3":
+      "Create a capsule makeup collection specific to your needs.",
+    "lessons.pricing.masterclass.willLearn.item4":
+      "Understand different face shapes and be able to identify your own.",
+    "lessons.pricing.masterclass.willLearn.item5":
+      "Essential product recommendations for your makeup bag.",
+
+    "lessons.pricing.masterclass.duration.title": "Duration and format",
+    "lessons.pricing.masterclass.duration.time": "2:00h – 3:00h maximum",
+    "lessons.pricing.masterclass.duration.modality": "Group format (4-10 people), with in-home or virtual class.",
+
+    // Workshops - Detailed sections
+    "lessons.pricing.corporate.title": "WORKSHOPS",
+    "lessons.pricing.corporate.price": "Price per group",
+    "lessons.pricing.corporate.duration": "2:00h - 2:30h",
+
+    "lessons.pricing.corporate.forWhom.title": "Who is this for",
+    "lessons.pricing.corporate.forWhom.item1":
+      "Companies, churches, schools, universities, work teams and professionals who want to project a fresh, confident and consistent image.",
+    "lessons.pricing.corporate.forWhom.item2":
+      "Ideal for internal training, wellness activities, special events or educational workshops.",
+
+    "lessons.pricing.corporate.includes.title": "What's included",
+    "lessons.pricing.corporate.includes.item1":
+      "Interactive session adapted to the team's needs.",
+    "lessons.pricing.corporate.includes.item2":
+      "Materials and products for demonstrations during the workshop.",
+    "lessons.pricing.corporate.includes.item3":
+      "Guide with tips and personalized recommendations for each participant.",
+    "lessons.pricing.corporate.includes.item4":
+      "Post-workshop follow-up to resolve additional questions.",
+
+    "lessons.pricing.corporate.willLearn.title": "What you'll learn",
+    "lessons.pricing.corporate.willLearn.item1":
+      "Quick skincare routines for daily work life.",
+    "lessons.pricing.corporate.willLearn.item2":
+      "Light and professional makeup techniques that convey confidence.",
+    "lessons.pricing.corporate.willLearn.item3":
+      "How to choose practical products for an office kit.",
+    "lessons.pricing.corporate.willLearn.item4":
+      "Personal image tips applied to makeup (colors, styles, presentation).",
+    "lessons.pricing.corporate.willLearn.item5":
+      "Tips to maintain a fresh look during long work days.",
+
+    "lessons.pricing.corporate.duration.title": "Duration and format",
+    "lessons.pricing.corporate.duration.time": "2:00h – 2:30h",
+    "lessons.pricing.corporate.duration.modality": "In-person or virtual format, adapted to the company's facilities.",
+
+    // Old masterclass items (deprecated but kept for compatibility)
     "lessons.pricing.masterclass.item1": "You'll learn an everyday makeup look that feels quick and simple to apply.",
     "lessons.pricing.masterclass.item2":
       "Helping you to create a capsule makeup collection that is specific to your needs.",
@@ -294,11 +408,13 @@ const translations: Record<Language, Record<string, string>> = {
     "lessons.artist.subtitle": "YOUR ARTIST",
     "lessons.artist.name": "GABRIELA ALVAREZ | MAKEUP ARTIST",
     "lessons.artist.p1":
-      "I am passionate about makeup, skincare and working in the world of weddings. I pride myself on listening to my clients' requirements. We will take time to discuss your makeup concerns and current routine. After working in the beauty and makeup industry over the last 8 years I know what products I love and most importantly what works best. I want you to feel confident in your skin and to enjoy putting on your makeup.",
+      "There's something special about makeup that goes beyond the visible. For me, it's a way to connect, to listen, to accompany. I'm 24 years old, and from a young age I discovered that the art of beautifying can also be a doorway for others to recognize themselves, value themselves, and see themselves as they truly are.",
     "lessons.artist.p2":
-      "I also love good skincare. I believe the key to flawless makeup starts with a good skincare routine. I am a true skincare junkie, always researching and trialing new products to learn how they will work with different skin types. I can provide advice and tips on how to achieve the best skin base for your makeup.",
+      "My faith is part of everything I do. I believe that beauty has purpose, and that every face tells a story that deserves to be treated with respect, care and joy. I love teaching, sharing what I know, and creating spaces where each person can discover their style, their identity and their voice.",
     "lessons.artist.p3":
-      "Most of all, I believe in creating fun, memorable makeup experiences that leave you feeling confident, happy and calm.",
+      "More than techniques, I love creating experiences. Moments where makeup becomes a tool to celebrate what's already inside you.",
+    "lessons.artist.p4":
+      "I'm also passionate about good skincare. I firmly believe that the key to flawless makeup starts with a solid skincare routine. I'm always researching and testing new products to understand how they work with different skin types, and I love sharing these discoveries with you so you can achieve the best base for your makeup.",
     "lessons.artist.signature": "Gabriela Alvarez",
     "lessons.artist.cta": "LEARN MORE",
   },
@@ -309,7 +425,6 @@ const translations: Record<Language, Record<string, string>> = {
     "nav.makeupLessons": "Clases de Maquillaje",
     "nav.about": "Sobre Mí",
     "nav.contact": "Contacto",
-    "nav.blog": "Blog",
 
     // Hero Section
     "hero.subtitle": "Maquilladora de Bodas",
@@ -346,7 +461,9 @@ const translations: Record<Language, Record<string, string>> = {
     "about.hero.title1": "Detrás de la",
     "about.hero.title2": "Maquilladora",
     "about.hero.intro":
-      "Hola, soy Gabriela.\n\nMe especializo en crear maquillaje sin esfuerzo, fresco y pulido para la novia moderna. Soy apasionada del maquillaje, el cuidado de la piel y trabajar en el mundo de las bodas.\n\nCreo en crear experiencias de maquillaje divertidas y memorables que te dejen sintiéndote segura, feliz y tranquila. Me enorgullezco de mi estilo de maquillaje y me aseguro de que cada novia se sienta radiante y segura en su día especial. Desde la primera consulta hasta el último retoque, estoy comprometida a hacer que tu día de boda sea verdaderamente memorable.",
+      "Hola, soy Gabriela. Desde que descubrí el maquillaje entendí que no se trata solo de técnicas o productos, sino de personas y momentos únicos. Me apasiona acompañar a novias en su día especial, a quinceañeras que celebran una etapa inolvidable, y a cada mujer que desea sentirse segura, radiante y feliz.\n\nMe encanta crear looks frescos, naturales y pulidos, que resalten lo mejor de ti sin perder tu esencia. Para mí, maquillar es escuchar, conectar y cuidar cada detalle para que disfrutes la experiencia tanto como el resultado.\n\nCreo en la belleza con propósito. En el poder de una buena conversación mientras aplico base, en los silencios que dicen 'confío en ti', y en los detalles que hacen que ese día sea inolvidable.\n\nDesde la primera charla hasta el último retoque, estoy contigo. Porque más que maquillaje, lo que busco es crear una experiencia que te abrace, te empodere y te haga sonreír.",
+    "about.hero.signature.name": "Gabriela Álvarez",
+    "about.hero.signature.title": "Maquilladora & Educadora",
     "about.hero.cta": "RESERVA UNA LLAMADA DE DESCUBRIMIENTO",
 
     "about.journey.title1": "Todo comenzó",
@@ -354,22 +471,36 @@ const translations: Record<Language, Record<string, string>> = {
     "about.journey.title3": "diciéndome que",
     "about.journey.title4": "quería un cambio.",
     "about.journey.p1":
-      "Mi viaje como maquilladora comenzó desde mi propia experiencia. Mi madre era esteticista cuando yo estaba creciendo, tuvo un salón por más de 20 años y luego se convirtió en maquilladora independiente. Siempre me enseñaba trucos y consejos sobre el cuidado de la piel y el maquillaje. La mayoría de las adolescentes tenían pósters de estrellas del pop y boy bands cuando eran jóvenes, yo siempre me sentía atraída por el maquillaje en las revistas VOGUE, Glamour y Marie Claire y solía arrancar las campañas de belleza de las revistas y ponerlas en mi pared.",
+      "En 2016, cuando tenía 15 años, creé una tienda virtual para vender maquillaje traído de Estados Unidos, sin imaginar que esa decisión sería el inicio de algo mucho más grande. Rodeada de productos, colores y técnicas, descubrí una pasión que me transformó. Empecé a aprender de forma autodidacta, practicando en mi rostro y en el de otras personas, y más adelante tomé cursos para perfeccionar mi técnica. Mi kit era básico, pero mi corazón estaba lleno de ganas de crear arte en cada rostro.",
     "about.journey.p2":
-      "En 2015 mi madre falleció de cáncer, fue lo más difícil que he tenido que atravesar. Me enseñó que la vida es corta y tienes que seguir tus sueños. Así que, eso hice.",
+      "Con el tiempo, crecí… y también crecieron las dudas. ¿Seré suficiente? ¿Esto realmente vale la pena? La pandemia llegó y con ella, una etapa de silencio y abandono. Pero en medio de esa oscuridad, conocí a Jesús. Su amor renovó mi identidad, mi valor y mi propósito. Comprendí que lejos de Él no podía hacer nada… pero cerca, todo era posible.",
     "about.journey.p3":
-      "Había pasado años trabajando en el mundo corporativo, sintiéndome insatisfecha y anhelando algo más significativo. Decidí dar un salto de fe y empezar por mi cuenta. Me formé en prestigiosas academias de maquillaje bajo varios maquilladores y fotógrafos de primer nivel mientras aún trabajaba en mi empleo diario. Después de terminar mi formación, comencé a hacer trabajos de maquillaje por el lado construyendo mi negocio hasta que un día di el salto, renuncié a mi trabajo y nunca miré atrás. Convertirme en maquilladora era un sueño mío y no podría imaginar hacer otra cosa ahora. Quería hacer un trabajo que me apasionara, donde pudiera conocer personas y hacerlas sentir seguras en su propia piel.",
+      "Así inicié mi camino en redes sociales. Por gracia, crecieron. Llegaron marcas, colaboraciones, y una nueva forma de mostrarle al mundo lo que Dios había hecho conmigo. Pero lo que me devolvió al maquillaje fue algo más profundo: una señora mayor, en una asesoría, me permitió maquillarla por completo. Su rostro cambió, no por el maquillaje, sino por lo que sintió. Se sintió amada. Y yo… volví a recordar por qué empecé.",
+    "about.journey.p4":
+      "Hoy maquillo novias y quinceañeras, porque entiendo lo que significa estar en esas etapas. A ti, quinceañera, te elijo porque sé lo que es tener 15 años y sentir que debes cambiar algo de ti para ser bella, cuando la realidad es que ya eres bella. Y a ti, novia, te entiendo porque yo también viví ese día. Me automaquillé en mi boda, y sé que lo que más se necesita no es perfección… es paz.",
+    "about.journey.p5":
+      "Mi anhelo es que, al tocar tu rostro, sientas que Dios te abraza. Que mis brochas sean suaves caricias del Espíritu Santo. Que mi voz te recuerde que ya eres hermosa. No quiero ser solo tu maquillista. Quiero ser tu compañera, tu amiga, tu refugio en momentos de transición.",
 
     "about.quote.text":
       "Me apasiona asegurarme de que mis novias estén relajadas, tranquilas y felices en la mañana de su boda para que puedan comenzar su gran día viéndose y sintiéndose absolutamente lo mejor.",
 
-    "about.expertise.title": "EXPERIENCIA",
-    "about.expertise.description":
-      "Creo que nunca puedes saberlo todo, así que continúo formándome. Ser maquilladora de bodas es mi pasión pero no es donde termina. Constantemente me desafío a mí misma lanzándome a emocionantes sesiones de fotos, asistiendo a masterclasses de los mejores maquilladores y marcas como NARS, Tom Ford, MAC, Armani, Bobbi Brown y Charlotte Tilbury por nombrar algunas y empujando los límites experimentando con nuevas tendencias, estilos y técnicas que aprendo.",
+    "about.expertise.title": "MI EXPERIENCIA",
+    "about.expertise.p1":
+      "Mi camino en el maquillaje ha sido profundamente personal. Aunque gran parte de mi formación ha sido autodidacta, puedo decir con certeza que la paciencia ha sido mi mejor maestra. Desde muy joven me dediqué a estudiar, practicar y perfeccionar cada técnica, explorando colores, texturas y estilos con dedicación y curiosidad.",
+    "about.expertise.p2":
+      "A lo largo de los años, he complementado mi aprendizaje con formaciones profesionales. En 2019 obtuve una certificación con Only Masters, y ese mismo año tuve el privilegio de participar en el único Masterclass de Danessa Myricks realizado en Ciudad de Panamá—una experiencia que marcó profundamente mi visión del maquillaje como arte y como herramienta de transformación.",
+    "about.expertise.p3":
+      "Hoy, cada rostro que maquillo lleva consigo todo lo que he aprendido: técnica, sensibilidad y propósito.",
 
-    "about.bespoke.title": "PERSONALIZADO",
-    "about.bespoke.description":
-      "Creo que cada novia es única y merece su propia experiencia personalizada en su día de boda. Me encanta crear looks naturales e impecables que acentúan la belleza natural de mis novias.",
+    "about.bespoke.title": "PROPÓSITO",
+    "about.bespoke.p1":
+      "Mi propósito va más allá del maquillaje. Oro para que mis manos sean bendecidas, para que veas tu rostro como el lienzo perfecto que Dios creó. Que al pasar mis brochas sientas las dulces caricias del Espíritu Santo y que cuando hable escuches la voz apacible de Dios.",
+    "about.bespoke.p2":
+      "No quiero ser solo tu maquillista, quiero ser tu compañera en momentos de transición, esa amiga que te hace reír, te escucha, te calma y te defiende. Quiero dejarte hermosa, pero más allá de eso quiero recordarte que ya lo eres.",
+    "about.bespoke.verse.title": "Elogio de la mujer virtuosa",
+    "about.bespoke.verse.reference": "Proverbios 31:10",
+    "about.bespoke.verse.text":
+      "Mujer virtuosa, ¿quién la hallará? Porque su estima sobrepasa largamente a la de las piedras preciosas.",
 
     "about.funFacts.subtitle": "DETRÁS DEL PINCEL",
     "about.funFacts.title": "DATOS CURIOSOS Y FAVORITOS",
@@ -407,7 +538,6 @@ const translations: Record<Language, Record<string, string>> = {
     "footer.bridal": "Novias",
     "footer.specialEvents": "Eventos Especiales",
     "footer.lessons": "Clases de Maquillaje",
-    "footer.blog": "Leer el Blog",
     "footer.info": "Info",
     "footer.contactMe": "Contáctame",
     "footer.policies": "Políticas",
@@ -557,25 +687,126 @@ const translations: Record<Language, Record<string, string>> = {
 
     "lessons.pricing.title": "PRECIOS",
     "lessons.pricing.oneOnOne.title": "CLASES 1:1",
-    "lessons.pricing.oneOnOne.price": "$150",
-    "lessons.pricing.oneOnOne.duration": "1.5 Horas",
-    "lessons.pricing.masterclass.title": "MASTERCLASS",
-    "lessons.pricing.masterclass.price": "$100 PP",
-    "lessons.pricing.masterclass.duration": "2 Horas",
+    "lessons.pricing.oneOnOne.price": "$200",
+    "lessons.pricing.oneOnOne.duration": "2:00h - 2:30h",
+    "lessons.pricing.masterclass.title": "LECCIONES GRUPALES",
+    "lessons.pricing.masterclass.price": "$50 PP",
+    "lessons.pricing.masterclass.duration": "2:00h - 3:00h",
+    "lessons.pricing.masterclass.minParticipants": "Mínimo 4 personas, máximo 10",
     "lessons.pricing.startingFrom": "DESDE",
-    "lessons.pricing.included": "QUÉ INCLUYE",
     "lessons.pricing.cta": "CONSULTAR AHORA",
 
-    "lessons.pricing.oneOnOne.item1":
-      "Aprender la importancia de una rutina de cuidado de la piel y cómo afecta tu maquillaje.",
-    "lessons.pricing.oneOnOne.item2": "Bases - fórmulas, aplicación y cómo hacer que tu producto dure",
-    "lessons.pricing.oneOnOne.item3": "Productos en crema versus en polvo - cuándo usarlos y cómo funcionan juntos",
-    "lessons.pricing.oneOnOne.item4":
-      "Análisis de color - subtonos, corrección de color, corrector versus corrector y qué te favorece.",
-    "lessons.pricing.oneOnOne.item5": "Formas de cara y ojos y cómo dónde aplicamos nuestro maquillaje y los efectos.",
-    "lessons.pricing.oneOnOne.item6":
-      "Preguntas - abierta a responder cualquier pregunta sobre tus preocupaciones de maquillaje",
+    // Clases 1:1 - Secciones detalladas
+    "lessons.pricing.oneOnOne.forWhom.title": "Para quién está dirigido",
+    "lessons.pricing.oneOnOne.forWhom.item1":
+      "Para quienes quieren aprender maquillaje de manera personalizada, con acompañamiento paso a paso y sin sentirse abrumadas.",
+    "lessons.pricing.oneOnOne.forWhom.item2":
+      "Para quienes buscan dejar de imitar tutoriales y empezar a entender qué les funciona a ellas en la vida real.",
+    "lessons.pricing.oneOnOne.forWhom.item3":
+      "Para amantes del maquillaje que quieren construir seguridad y confianza en lo que aplican, con la guía de una profesional.",
 
+    "lessons.pricing.oneOnOne.includes.title": "Qué incluye",
+    "lessons.pricing.oneOnOne.includes.item1":
+      "Todos los materiales necesarios para realizar un maquillaje social durante la clase.",
+    "lessons.pricing.oneOnOne.includes.item2":
+      "Productos de maquillaje para que practiques y experimentes sin preocuparte por traer nada.",
+    "lessons.pricing.oneOnOne.includes.item3": "Guía personalizada según tu tipo de piel, estilo y necesidades.",
+    "lessons.pricing.oneOnOne.includes.item4": "Espacio abierto para resolver todas tus dudas de maquillaje.",
+
+    "lessons.pricing.oneOnOne.willLearn.title": "Qué aprenderás",
+    "lessons.pricing.oneOnOne.willLearn.item1":
+      "Identificar el tipo de piel y cómo prepararla correctamente.",
+    "lessons.pricing.oneOnOne.willLearn.item2":
+      "Reconocer tu subtono y aprender los principios básicos de colorimetría.",
+    "lessons.pricing.oneOnOne.willLearn.item3":
+      "Descubrir tu estilo personal y cómo aplicarlo al maquillaje que realmente te representa.",
+    "lessons.pricing.oneOnOne.willLearn.item4":
+      "Aplicación de base y técnicas de corrección adaptadas a tu rostro.",
+    "lessons.pricing.oneOnOne.willLearn.item5":
+      "Visagismo: entender la forma de tu rostro y cejas para resaltar tus facciones.",
+    "lessons.pricing.oneOnOne.willLearn.item6":
+      "Diferencias entre productos en crema y en polvo, y cómo combinarlos correctamente.",
+    "lessons.pricing.oneOnOne.willLearn.item7": "Aplicación precisa de sombras según la forma de tus ojos.",
+    "lessons.pricing.oneOnOne.willLearn.item8":
+      "Exploraremos fórmulas de distintos productos para encontrar lo que mejor se adapta a ti.",
+
+    "lessons.pricing.oneOnOne.duration.title": "Duración y modalidad",
+    "lessons.pricing.oneOnOne.duration.time": "2:00h – 2:30h máximo",
+    "lessons.pricing.oneOnOne.duration.modality": "Modalidad individual, con clase a domicilio.",
+
+    // Lecciones Grupales - Secciones detalladas
+    "lessons.pricing.masterclass.forWhom.title": "Para quién está dirigido",
+    "lessons.pricing.masterclass.forWhom.item1":
+      "Para grupos de amigas que quieren aprender juntas en un ambiente divertido y relajado.",
+    "lessons.pricing.masterclass.forWhom.item2":
+      "Para iglesias, grupos juveniles o comunidades que buscan una actividad educativa y entretenida.",
+    "lessons.pricing.masterclass.forWhom.item3":
+      "Para quienes prefieren aprender en grupo pero manteniendo atención personalizada al no ser un grupo tan grande.",
+
+    "lessons.pricing.masterclass.includes.title": "Qué incluye",
+    "lessons.pricing.masterclass.includes.item1":
+      "Todos los materiales necesarios para que cada participante practique durante la clase.",
+    "lessons.pricing.masterclass.includes.item2":
+      "Diagnóstico de piel personalizado para cada participante.",
+    "lessons.pricing.masterclass.includes.item3":
+      "Práctica en vivo: nos maquillaremos durante la clase para aplicar lo aprendido.",
+    "lessons.pricing.masterclass.includes.item4":
+      "Atención cercana enfocándome en ciertos detalles importantes para cada participante.",
+
+    "lessons.pricing.masterclass.willLearn.title": "Qué aprenderás",
+    "lessons.pricing.masterclass.willLearn.item1":
+      "Técnicas de maquillaje diario que sean rápidas y simples de aplicar.",
+    "lessons.pricing.masterclass.willLearn.item2":
+      "Cómo identificar tu tipo de piel y preparación básica antes del maquillaje.",
+    "lessons.pricing.masterclass.willLearn.item3":
+      "Crear una colección cápsula de maquillaje específica para tus necesidades.",
+    "lessons.pricing.masterclass.willLearn.item4":
+      "Entender diferentes formas de cara y poder identificar la tuya.",
+    "lessons.pricing.masterclass.willLearn.item5":
+      "Recomendaciones de productos esenciales para tu bolsa de maquillaje.",
+
+    "lessons.pricing.masterclass.duration.title": "Duración y modalidad",
+    "lessons.pricing.masterclass.duration.time": "2:00h – 3:00h máximo",
+    "lessons.pricing.masterclass.duration.modality": "Modalidad grupal (4-10 personas), con clase a domicilio o virtual.",
+
+    // Talleres - Secciones detalladas
+    "lessons.pricing.corporate.title": "TALLERES",
+    "lessons.pricing.corporate.price": "Precio según grupo",
+    "lessons.pricing.corporate.duration": "2:00h - 2:30h",
+
+    "lessons.pricing.corporate.forWhom.title": "Para quién está dirigido",
+    "lessons.pricing.corporate.forWhom.item1":
+      "Empresas, iglesias, escuelas, universidades, equipos de trabajo y profesionales que desean proyectar una imagen fresca, segura y coherente.",
+    "lessons.pricing.corporate.forWhom.item2":
+      "Ideal para capacitaciones internas, actividades de bienestar, eventos especiales o talleres educativos.",
+
+    "lessons.pricing.corporate.includes.title": "Qué incluye",
+    "lessons.pricing.corporate.includes.item1":
+      "Sesión interactiva adaptada a las necesidades del equipo.",
+    "lessons.pricing.corporate.includes.item2":
+      "Materiales y productos para demostraciones durante el taller.",
+    "lessons.pricing.corporate.includes.item3":
+      "Guía de tips y recomendaciones personalizadas para cada participante.",
+    "lessons.pricing.corporate.includes.item4":
+      "Seguimiento post-taller para resolver dudas adicionales.",
+
+    "lessons.pricing.corporate.willLearn.title": "Qué aprenderás",
+    "lessons.pricing.corporate.willLearn.item1":
+      "Rutinas rápidas de cuidado de la piel para el día a día laboral.",
+    "lessons.pricing.corporate.willLearn.item2":
+      "Técnicas de maquillaje ligero y profesional que transmiten confianza.",
+    "lessons.pricing.corporate.willLearn.item3":
+      "Cómo elegir productos prácticos para un kit de oficina.",
+    "lessons.pricing.corporate.willLearn.item4":
+      "Tips de imagen personal aplicados al maquillaje (colores, estilos, presentación).",
+    "lessons.pricing.corporate.willLearn.item5":
+      "Consejos para mantener un look fresco en jornadas largas.",
+
+    "lessons.pricing.corporate.duration.title": "Duración y modalidad",
+    "lessons.pricing.corporate.duration.time": "2:00h – 2:30h",
+    "lessons.pricing.corporate.duration.modality": "Modalidad presencial o virtual, adaptada a las instalaciones de la empresa.",
+
+    // Old masterclass items (deprecated but kept for compatibility)
     "lessons.pricing.masterclass.item1":
       "Aprenderás un look de maquillaje diario que se siente rápido y simple de aplicar.",
     "lessons.pricing.masterclass.item2":
@@ -588,11 +819,13 @@ const translations: Record<Language, Record<string, string>> = {
     "lessons.artist.subtitle": "TU ARTISTA",
     "lessons.artist.name": "GABRIELA ALVAREZ | MAQUILLADORA",
     "lessons.artist.p1":
-      "Me apasiona el maquillaje, el cuidado de la piel y trabajar en el mundo de las bodas. Me enorgullezco de escuchar los requisitos de mis clientas. Nos tomaremos el tiempo para discutir tus preocupaciones de maquillaje y tu rutina actual. Después de trabajar en la industria de la belleza y el maquillaje durante los últimos 8 años, sé qué productos me encantan y lo más importante, qué funciona mejor. Quiero que te sientas segura en tu piel y que disfrutes poniéndote tu maquillaje.",
+      "Hay algo especial en el maquillaje que va más allá de lo visible. Para mí, es una forma de conectar, de escuchar, de acompañar. Tengo 24 años, y desde muy joven descubrí que el arte de embellecer también puede ser una puerta para que otras personas se reconozcan, se valoren y se vean como son.",
     "lessons.artist.p2":
-      "También me encanta el buen cuidado de la piel. Creo que la clave para un maquillaje impecable comienza con una buena rutina de cuidado de la piel. Soy una verdadera adicta al cuidado de la piel, siempre investigando y probando nuevos productos para aprender cómo funcionarán con diferentes tipos de piel. Puedo proporcionar consejos y tips sobre cómo lograr la mejor base de piel para tu maquillaje.",
+      "Mi fe es parte de todo lo que hago. Creo que la belleza tiene propósito, y que cada rostro cuenta una historia que merece ser tratada con respeto, cuidado y alegría. Me encanta enseñar, compartir lo que sé, y crear espacios donde cada persona pueda descubrir su estilo, su identidad y su voz.",
     "lessons.artist.p3":
-      "Sobre todo, creo en crear experiencias de maquillaje divertidas y memorables que te dejen sintiéndote segura, feliz y tranquila.",
+      "Más que técnicas, me gusta crear experiencias. Momentos donde el maquillaje se convierte en una herramienta para celebrar lo que ya está dentro de ti.",
+    "lessons.artist.p4":
+      "También soy una apasionada del buen cuidado de la piel. Creo firmemente que la clave para un maquillaje impecable comienza con una rutina de skincare sólida. Siempre estoy investigando y probando nuevos productos para entender cómo funcionan con diferentes tipos de piel, y me encanta compartir estos descubrimientos contigo para que puedas lograr la mejor base para tu maquillaje.",
     "lessons.artist.signature": "Gabriela Alvarez",
     "lessons.artist.cta": "SABER MÁS",
   },

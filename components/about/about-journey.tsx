@@ -23,6 +23,8 @@ export function AboutJourney() {
               <p>{t("about.journey.p1")}</p>
               <p>{t("about.journey.p2")}</p>
               <p>{t("about.journey.p3")}</p>
+              <p>{t("about.journey.p4")}</p>
+              <p>{t("about.journey.p5")}</p>
             </div>
           </div>
 

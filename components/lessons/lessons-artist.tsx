@@ -22,6 +22,7 @@ export function LessonsArtist() {
               <p>{t("lessons.artist.p1")}</p>
               <p>{t("lessons.artist.p2")}</p>
               <p>{t("lessons.artist.p3")}</p>
+              <p>{t("lessons.artist.p4")}</p>
             </div>
 
             {/* Signature */}

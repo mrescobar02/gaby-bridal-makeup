@@ -22,16 +22,14 @@ export function Header() {
       services: "Services",
       makeupLessons: "Makeup Lessons",
       about: "About",
-      contact: "Contact",
-      blog: "Blog"
+      contact: "Contact"
     },
     es: {
       bridal: "Novia",
       services: "Servicios",
       makeupLessons: "Clases de Maquillaje",
       about: "Sobre Mí",
-      contact: "Contacto",
-      blog: "Blog"
+      contact: "Contacto"
     }
   }
 
@@ -43,7 +41,6 @@ export function Header() {
     { name: t.makeupLessons, href: `/${currentLang}/makeup-lessons` },
     { name: t.about, href: `/${currentLang}/about` },
     { name: t.contact, href: `/${currentLang}/contact` },
-    { name: t.blog, href: `/${currentLang}/blog` },
   ]
 
   return (

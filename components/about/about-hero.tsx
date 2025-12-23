@@ -24,6 +24,11 @@ export function AboutHero() {
 
             <p className="text-muted-foreground leading-relaxed text-base">{t("about.hero.intro")}</p>
 
+            <div className="pt-4">
+              <p className="font-serif text-foreground text-base mb-1">{t("about.hero.signature.name")}</p>
+              <p className="font-serif italic text-foreground/70 text-sm">{t("about.hero.signature.title")}</p>
+            </div>
+
             <Link
               href="/contact"
               className="inline-block px-8 py-3 bg-primary text-primary-foreground text-sm tracking-wider hover:bg-primary/90 transition-colors"

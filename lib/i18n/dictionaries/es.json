@@ -89,5 +89,17 @@
         }
       }
     }
+  },
+  "about": {
+    "funFacts": {
+      "subtitle": "DETRÁS DEL PINCEL",
+      "title": "DATOS CURIOSOS Y FAVORITOS",
+      "intro": "Cuando no estoy maquillando, me gusta disfrutar de lo simple: estar en casa con mi esposo y mis perritos, compartir una buena comida, salir a pasear sin prisa. La vida familiar es mi refugio, y los momentos tranquilos son mi forma favorita de recargarme.",
+      "fact1": "Últimamente he descubierto una pasión por el turismo. Me encanta conocer nuevos lugares, pero sobre todo, saborearlos. Los tours gastronómicos son mi forma preferida de conectar con la cultura de cada sitio—porque creo que la comida cuenta historias, une personas y revela mucho más que sabores.",
+      "fact2": "También disfruto profundamente hacer comunión con mis hermanos de la iglesia. Son espacios que me llenan el alma, me recuerdan lo que importa y me conectan con lo eterno.",
+      "fact3": "Dato curioso: Amo los masajes, son mi forma de terapia. Si me ves en la calle con la mano estirada y mi esposo sobándome, déjame ahí: es justo donde quiero estar.",
+      "fact4": "Me encanta crear ambientes tranquilos en casa. Cuando trabajo, me gusta encender una vela y tener flores frescas cerca.",
+      "fact5": "La vida simple y bien vivida es mi mayor lujo."
+    }
   }
 }
